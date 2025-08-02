@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Gilang Heavy's Portfolio</title>
+    <link href="data:image/x-icon;base64," rel="icon" type="image/x-icon" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&amp;family=Inter:wght@400;500;700;900&amp;family=Noto+Sans:wght@400;500;700;900&amp;display=swap"
+      rel="stylesheet" />
+    <style type="text/tailwindcss">
+      :root {
+        --brand-blue: #0645aa;
+        --brand-gray: #f1f3f4;
+        --text-primary: #202124;
+        --text-secondary: #5f6368;
+      }
+      body {
+        font-family: "Google Sans", "Inter", sans-serif;
+      }
+    </style>
+  </head>
+  <body class="bg-white text-[var(--text-primary)]">
+    <div class="flex flex-col min-h-screen">
+      <header class="flex items-center justify-between px-6 py-4">
+        <a class="flex items-center gap-2" href="#">
+          <svg
+            class="h-6 w-6 text-[var(--brand-blue)]"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14.08V7.92l6.08 4.08L11 16.08z"></path>
+          </svg>
+          <span class="text-lg font-medium text-gray-800">My Profile</span>
+        </a>
+        <div class="flex items-center gap-6">
+          <nav
+            class="hidden md:flex items-center gap-6 text-sm font-medium text-[var(--text-secondary)]">
+            <a class="hover:text-[var(--text-primary)]" href="/">About</a>
+            <a
+              class="hover:text-[var(--text-primary)]"
+              href="https://github.com/gilangheavy"
+              >Projects</a
+            >
+            <a
+              class="hover:text-[var(--text-primary)]"
+              href="mailto:gilangheavy@gmail.com"
+              >Contact</a
+            >
+          </nav>
+          <div
+            class="size-10 rounded-full bg-cover bg-center"
+            style="
+              background-image: url('https://avatars.githubusercontent.com/u/38318210?v=4');
+            "></div>
+        </div>
+      </header>
+      <main
+        class="flex flex-1 flex-col items-center justify-center text-center px-4">
+        <div class="max-w-2xl">
+          <h1
+            class="text-4xl md:text-6xl mb-2 font-bold tracking-tight text-balance text-transparent bg-gradient-to-tr from-[#3f92d6] to-[#18309c] bg-clip-text py-2">
+            Hi, I'm Gilang.
+          </h1>
+          <h2 class="text-4xl md:text-6xl font-bold tracking-tight mb-6">
+            A Software Engineer.
+          </h2>
+          <p class="text-lg md:text-xl text-[var(--text-secondary)] mb-8">
+            I'm passionate about building scalable and efficient applications. I
+            enjoy solving complex problems and creating innovative,
+            user-friendly solutions.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a
+              class="inline-flex items-center justify-center rounded-md px-6 py-3 text-base font-medium text-white bg-[var(--brand-blue)] hover:bg-blue-700 transition-colors"
+              href="https://github.com/gilangheavy">
+              View My Projects
+            </a>
+            <a
+              class="inline-flex items-center justify-center rounded-md px-6 py-3 text-base font-medium text-[var(--text-secondary)] bg-[var(--brand-gray)] hover:bg-gray-200 transition-colors"
+              href="mailto:gilangheavy@gmail.com">
+              Contact Me
+            </a>
+          </div>
+        </div>
+      </main>
+      <footer class="text-center py-6 text-sm text-[var(--text-secondary)]">
+        <p>© 2025 Gilang Heavy | All rights reserved.</p>
+      </footer>
+    </div>
+  </body>
+</html>
